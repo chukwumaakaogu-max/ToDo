@@ -1,0 +1,87 @@
+
+#Nav {
+    display: flex;
+    justify-content: space-between;
+    background: linear-gradient(90deg, rgb(231, 111, 217) 0%, rgb(130, 201, 240) 100%);
+    padding: 10px;
+}
+#Nav2 {
+    background-color: rgb(255, 255, 255);
+    justify-content: space-around;
+    display: flex;
+    padding: 85px;
+}
+#TaskHero {
+    color: white;
+    font-size: 40px;
+    font-weight: bolder;
+}
+#AddTask {
+    border-radius: 10px;
+    background-color: rgb(231, 111, 217);
+    color: rgb(255, 255, 255);
+    border: none;
+    padding: 5px 23px;
+    font-size: 30px;
+    font-weight: bolder;
+    border: 2px solid rgb(255, 255, 255);
+}
+#AllTasks {
+    border-radius: 10px;
+    background: linear-gradient(90deg, rgb(231, 111, 217) 0%, rgb(130, 201, 240) 100%);
+    color: rgb(255, 255, 255);
+    border: none;
+    padding: 2px 12px;
+    font-size: 30px;
+    font-weight: bolder;
+    border: 2px solid rgb(255, 255, 255);
+}
+#HighPriority {
+    border-radius: 10px;
+    background: linear-gradient(90deg, rgb(231, 111, 217) 0%, rgb(130, 201, 240) 100%);
+    color: rgb(255, 255, 255);
+    border: none;
+    padding: 2px 12px;
+    font-size: 30px;
+    font-weight: bolder;
+    border: 2px solid rgb(255, 255, 255);
+}
+#MediumPriority {
+    border-radius: 10px;
+    background: linear-gradient(90deg, rgb(231, 111, 217) 0%, rgb(130, 201, 240) 100%);
+    color: rgb(255, 255, 255);
+    padding: 2px 12px;
+    font-size: 30px;
+    font-weight: bolder;
+    border: 2px solid rgb(255, 255, 255);
+}
+#LowPriority {
+    border-radius: 10px;
+    background: linear-gradient(90deg, rgb(231, 111, 217) 0%, rgb(130, 201, 240) 100%);
+    color: rgb(255, 255, 255);
+    border: none;
+    padding: 2px 12px;
+    font-size: 30px;
+    font-weight: bolder;
+    border: 2px solid rgb(255, 255, 255);
+}
+button:hover {
+    background-color: rgb(255, 255, 255);
+    color: rgb(55, 55, 55);
+    border: 2px solid rgb(119, 119, 119);
+    cursor: pointer;
+}
+#Nav3 {
+    padding: 85px;
+    background-color: white;
+}
+textarea {
+    border-radius: 10px;
+    background: linear-gradient(90deg, rgb(231, 111, 217) 0%, rgb(130, 201, 240) 100%);
+    color: rgb(255, 255, 255);
+    border: none;
+    padding: 2px 12px;
+    font-size: 30px;
+    font-weight: bolder;
+    border: 2px solid rgb(255, 255, 255);
+}
