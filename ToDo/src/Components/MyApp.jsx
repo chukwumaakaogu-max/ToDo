@@ -41,6 +41,9 @@ export default function MyApp() {
     function handleAllTasks() {
         setFilter("all");
     }
+    function handleDeleteTask(id) {
+        setTasks((prev) => prev.filter((task) => task.id !== id));
+    }
     const visibleTasks = tasks.filter(
         (t) => filter === "all" || t.priority === filter
     );
@@ -66,9 +69,14 @@ export default function MyApp() {
                     visibleTasks.map((t) => (
                         <div key={t.id} className="taskItem">
                             <span className="taskText">{t.text}</span>
-                            <span className={`priorityBadge ${t.priority}`}>
-                                {t.priority}
-                            </span>
+                            <div className="taskActions">
+                                <span className={`priorityBadge ${t.priority}`}>
+                                    {t.priority}
+                                </span>
+                                <button className="taskButton" onClick={() => handleDeleteTask(t.id)}>
+                                    Delete
+                                </button>
+                            </div>
                         </div>
                     ))
                 )}
